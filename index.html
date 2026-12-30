@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>沈暄词 · AI 工程与 AIGC 全链路作品集 | 南通大学软件工程</title>
+  <meta name="description" content="沈暄词（南通大学人工智能与计算机学院2024级软件工程）个人作品集：涵盖第二届AIGC青年大学生就业创业促进行动全国终审路演项目《改词回检 LineDelta v2.0》、10项国家级/省市级AI与文创赛事全案作品、23.3万播放抖音AI爆款与原创概念宣传片。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ================= Sticky Navigation ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#about">
+        <span class="brand-seal">沈</span>
+        <span class="brand-text">
+          <span class="brand-name">沈暄词</span>
+          <span class="brand-sub">XUANCI SHEN · AIGC PORTFOLIO</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about" class="active">个人简介</a>
+        <a href="#spotlight">终审路演重点</a>
+        <a href="#cat-ip">IP 与文创</a>
+        <a href="#cat-film">AI 影视动画</a>
+        <a href="#showreel">宣传片与爆款</a>
+        <a href="#cat-other">交互与图文</a>
+        <a href="#contact">联系我</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换浅纸或暗夜模式">☾ 暗夜模式</button>
+        <button class="icon-btn primary" data-print type="button" title="生成排版优化的 A4 PDF 作品集">⬇ 导出精装 PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= Hero & Personal Identity ================= -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            南通大学人工智能与计算机学院 · 2024级软件工程专业
+          </div>
+          <h1 class="hero-title">
+            你好，我是沈暄词<br>
+            用<span class="accent">软件工程思维</span>打造全链路 AIGC 作品
+          </h1>
+          <p class="hero-tagline">
+            聚焦 <strong>AI 离线应用系统研发</strong>、<strong>城市公共品牌 IP 与工业级文创设计</strong>、<strong>电影级 AIGC 影视与程序动画</strong>及<strong>交互式数字艺术</strong>。近期高密度实战 <strong>10 项国家级与省市级 AI 赛事</strong>（14 组专题成品），代表作《改词回检 LineDelta Studio v2.0》已入围第二届 AIGC 青年大学生就业创业促进行动全国终审，并于 <strong>2026 年 12 月 27 日</strong> 完成线上路演答辩。
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#spotlight">查看全国终审重点项目 ↓</a>
+            <a class="btn btn-secondary" href="#cat-ip">浏览 IP 文创与四大分类专题</a>
+          </div>
+
+          <div class="hero-contact-strip">
+            <button class="contact-pill" type="button" data-copy="19732363906" data-label="手机号">
+              <span>📞 电话</span><code>19732363906</code>
+            </button>
+            <button class="contact-pill" type="button" data-copy="xcs321221" data-label="微信号">
+              <span>💬 微信</span><code>xcs321221</code>
+            </button>
+            <span class="contact-pill">
+              <span>📍 江苏 · 南通大学</span>
+            </span>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-val highlight">全国终审</div>
+              <div class="metric-label">12.27 完成线上路演<br>《改词回检 v2.0》</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">10 项</div>
+              <div class="metric-label">国家级与省市级<br>权威 AI / 文创赛事</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">23.3万+</div>
+              <div class="metric-label">抖音 AI 短片播放<br>5,187 赞 · 1,170 评</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">17 套</div>
+              <div class="metric-label">软件 / IP / 短片 / 交互<br>全链路工程级交付</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portrait-wrap">
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img class="portrait-screen-img" id="heroPortraitImg" src="assets/img/profile_lifestyle_1.jpg" alt="沈暄词生活照 1 · 滨江夜色露台" title="点击放大浏览全部个人照片">
+              <img class="portrait-print-only" src="assets/img/profile_formal.jpg" alt="沈暄词正式形象照">
+              <div class="portrait-toggle" role="group" aria-label="切换生活照或形象照">
+                <button type="button" class="active" data-portrait="lifestyle">生活照 (3)</button>
+                <button type="button" data-portrait="formal">形象照</button>
+              </div>
+              <div class="portrait-nav" id="portraitNav" aria-label="切换生活照">
+                <button type="button" class="pnav-arrow" id="portraitPrev" aria-label="上一张生活照">‹</button>
+                <div class="pnav-dots" id="portraitDots"></div>
+                <span class="pnav-counter" id="portraitCounter">1 / 3</span>
+                <button type="button" class="pnav-arrow" id="portraitNext" aria-label="下一张生活照">›</button>
+              </div>
+            </div>
+            <div class="portrait-caption">
+              <span class="portrait-caption-main" id="portraitCaptionText">生活照 01 / 03 · 滨江夜色与城市天际线</span>
+              <span class="portrait-caption-tag">CLASS OF 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 独立重点类目：全国终审入围项目 LineDelta v2.0 ================= -->
+    <section class="section" id="spotlight">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">FEATURED NATIONAL FINALIST · 独立重点类目</div>
+            <h2 class="section-title">全国终审入围 ＆ 线上路演项目深度展示 · 改词回检 LineDelta</h2>
+            <p class="section-desc">从真实影视工业痛点出发，独立架构离线双盲取证算法与自动化修复工作站，已于 2026 年 12 月 27 日完成全国终审线上路演答辩。</p>
+          </div>
+        </div>
+
+        <div class="spotlight-box">
+          <div class="spotlight-ribbon">
+            <div class="ribbon-badge">
+              <span class="ribbon-pill">已入围全国终审 · 12.27 完成线上路演</span>
+              <span>第二届 AIGC 青年大学生就业创业促进行动暨 AI 微短剧作品征集活动 · AIGC 技术应用方案单元（校园组）</span>
+            </div>
+            <div class="ribbon-org">
+              <strong>举办方：</strong>新华社联合人力资源和社会保障部发起（教育部支持）· 中国新闻发展深圳有限公司主办（华为云、十方融海、DataEye 剧查查等协办）
+            </div>
+          </div>
+
+          <div class="spotlight-body">
+            <div class="spotlight-grid">
+              <div>
+                <div class="video-shell">
+                  <video controls preload="none" poster="assets/img/linedelta_hero.jpg">
+                    <source src="assets/videos/linedelta_demo_60s.mp4" type="video/mp4">
+                    您的浏览器不支持 HTML5 视频播放。
+                  </video>
+                  <img class="video-print-fallback" src="assets/img/linedelta_hero.jpg" alt="改词回检 LineDelta Studio v2.0 路演主视觉">
+                  <div class="video-caption-bar">
+                    <span>▶ 终审路演 60 秒实机精华演示（1080P · 原声实测）</span>
+                    <span>PPT 内嵌演出版 · 21 MB</span>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="spotlight-title-row">
+                  <h3>改词回检 LineDelta</h3>
+                  <span class="spotlight-sub">STUDIO v2.0</span>
+                </div>
+                <p class="spotlight-lead">
+                  面向微短剧成片交付与 AIGC 配音管线的<strong> 100% 本机离线双盲跨模态修订取证与自动化修复工作站</strong>，首创无提示双盲声字取证与毫秒级剪辑补录闭环，彻底破解 AIGC 短剧“音旧字新、音新字旧、整轨错位”交片痛点。
+                </p>
+
+                <div class="team-credit">
+                  <span><strong>申报人 / 答辩人：</strong>沈暄词（人工智能与计算机学院）</span>
+                  <span><strong>核心成员：</strong>刘卓妍（商学院）</span>
+                  <span><strong>指导教师：</strong>王舒雅、唐增阳</span>
+                </div>
+
+                <div class="kpi-strip">
+                  <div class="kpi-item">
+                    <div class="kpi-num">84 项</div>
+                    <div class="kpi-txt">五层实测<br>0 例旧词误放</div>
+                  </div>
+                  <div class="kpi-item">
+                    <div class="kpi-num">7.2 dB</div>
+                    <div class="kpi-txt">强配乐雨声<br>100% 抗噪</div>
+                  </div>
+                  <div class="kpi-item">
+                    <div class="kpi-num">2.66 ms</div>
+                    <div class="kpi-txt">一键修 SRT<br>导非编标记</div>
+                  </div>
+                  <div class="kpi-item">
+                    <div class="kpi-num">75-80%</div>
+                    <div class="kpi-txt">人工审片<br>工序压缩</div>
+                  </div>
+                  <div class="kpi-item">
+                    <div class="kpi-num">100%</div>
+                    <div class="kpi-txt">本机离线<br>母带零出境</div>
+                  </div>
+                </div>
+
+                <ul class="feature-bullets">
+                  <li><strong>物理隔离双盲取证：</strong>离线 faster-whisper-small（CPU int8）强制 <code>initial_prompt=None</code> 独立盲转写，根除大模型“把旧声音脑补抄成新台词”的提示词幻觉。</li>
+                  <li><strong>自研 1,030 行四级取证内核：</strong>攻克复合数词/百分比等价（15%↔百分之十五）、竖屏 1–4 段拆行前后向 DP、词级焦点定界与近音人名（陈默↔程默）防冤枉护栏。</li>
+                  <li><strong>检修复一体工业闭环：</strong>一键回拨校准外挂 SRT，直导 Premiere / DaVinci CSV、CMX3600 EDL、FCPXML v1.10 旗标及带锁画时长窗的 AIGC 补录 JSON 包。</li>
+                </ul>
+
+                <div class="spotlight-actions">
+                  <a class="btn btn-primary" href="assets/docs/LineDelta_v2_Manual.pdf" target="_blank" rel="noopener">📄 阅览完整 7 页项目说明书 (PDF)</a>
+                  <button class="btn btn-secondary" id="openLineDeltaModal" type="button">🖼 查看全部 9 张技术架构与实机截图</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="evidence-section">
+              <div class="evidence-header">
+                <span>项目说明书核心图谱 ＆ 终审实机运行截图精选</span>
+                <small class="no-print">点击任意图片可全屏高清放大翻阅</small>
+              </div>
+              <div class="evidence-grid" id="linedeltaEvidenceGrid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 第一大类：城市公共品牌 IP ＆ 工业级文创设计 ================= -->
+    <section class="section" id="cat-ip">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">CATEGORY 01 · IP ＆ CULTURAL-CREATIVE DESIGN</div>
+            <h2 class="section-title">第一大类 · 城市公共品牌 IP ＆ 工业级文创设计</h2>
+            <p class="section-desc">前置核心视觉与文创大案：覆盖北京国际设计周“AI北京”、江苏体育“苏超”、数字武当杯与圣城邹城 4 大重磅赛事，贯通“史料考据 → 标准三视图 → CMF 材质规范 → 开模结构与商业闭环”。</p>
+          </div>
+          <span class="cat-count-badge">共 4 组全案作品 · 点击卡片阅览高清三视图与评审方案书</span>
+        </div>
+
+        <div class="portfolio-grid grid-2col" id="gridIp"></div>
+      </div>
+    </section>
+
+    <!-- ================= 第二大类：AIGC 影视短片 ＆ 程序动画创作 ================= -->
+    <section class="section" id="cat-film">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">CATEGORY 02 · AIGC CINEMA ＆ PROCEDURAL ANIMATION</div>
+            <h2 class="section-title">第二大类 · AIGC 影视短片 ＆ 程序动画创作</h2>
+            <p class="section-desc">涵盖定格毛毡动画、大运河国风大片、硬核锂电消防科普、手绘生态动画、Python 逐帧程序动画与摩崖刻经微电影 6 部参赛作品，所有赛事均完整标注官方举办方。</p>
+          </div>
+          <span class="cat-count-badge">共 6 部参赛影片 · 严守赛事首发规范展示精选剧照</span>
+        </div>
+
+        <div class="compliance-note no-print">
+          <span>🛡️</span>
+          <span><strong>赛事原创首发合规提示：</strong>已完结终审路演的《改词回检》与第三大类两部原创宣传片均支持页面直接播放；其余仍处于评奖/投稿保护期的参赛短片严格遵循组委会“未公开发布完整视频”规范，均以高清定帧剧照与质检长图呈现，如需审看完整母片欢迎私下联系。</span>
+        </div>
+
+        <div class="portfolio-grid" id="gridFilm"></div>
+      </div>
+    </section>
+
+    <!-- ================= 第三大类：原创概念宣传片 ＆ 公域流量破圈验证 ================= -->
+    <section class="section" id="showreel">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">CATEGORY 03 · ORIGINAL PROMO SHOWREEL ＆ VIRAL IMPACT</div>
+            <h2 class="section-title">第三大类 · 原创概念宣传片 ＆ 公域流量破圈验证</h2>
+            <p class="section-desc">除竞赛实战外，持续探索设计驱动型动态影像与前沿 AI 视频工具的极限质感——既能独立出品发布会级概念宣传片，也在抖音斩获 23.3 万真实自然播放。</p>
+          </div>
+          <span class="cat-count-badge">2 部在线可播宣传片 ＋ 1 条 23.3 万播爆款</span>
+        </div>
+
+        <div class="media-bento">
+          <!-- Promo 1: Nantong University -->
+          <article class="media-card">
+            <div class="video-shell" style="border-radius:0; border:none; border-bottom:1px solid var(--border);">
+              <video controls preload="none" poster="assets/img/ntu_poster.jpg">
+                <source src="assets/videos/ntu_promo.mp4" type="video/mp4">
+              </video>
+              <img class="video-print-fallback" src="assets/img/ntu_poster.jpg" alt="南通大学宣传片：祈通中西">
+            </div>
+            <div class="media-card-body">
+              <div class="media-tag">ORIGINAL PROMO FILM · 01</div>
+              <h3>南通大学形象概念宣传片</h3>
+              <p>以极简编辑排版与动效叙事勾勒南通大学自 1912 年张謇创办医校、纺校至今的百年脉络，融入顾晓松院士团队等前沿科研突破与“祈通中西”校训建筑视觉高潮。</p>
+              <div class="media-meta-row">
+                <span>1920×1080 · 30fps</span>
+                <span>时长 38.8s · 独立创作</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Promo 2: GPT-6.3 Astra -->
+          <article class="media-card">
+            <div class="video-shell" style="border-radius:0; border:none; border-bottom:1px solid var(--border);">
+              <video controls preload="none" poster="assets/img/astra_poster.jpg">
+                <source src="assets/videos/astra_promo.mp4" type="video/mp4">
+              </video>
+              <img class="video-print-fallback" src="assets/img/astra_poster.jpg" alt="GPT-6.3 Astra 概念宣传片：A letter to Astra">
+            </div>
+            <div class="media-card-body">
+              <div class="media-tag">TECH LAUNCH CONCEPT · 02</div>
+              <h3>GPT-6.3 Astra 概念宣传片</h3>
+              <p><em>“A letter to Astra · SOUND / STUDIES”</em> —— 采用国际科技发布会级别的瑞士网格排版、几何星轨图形与声画律动可视化，打造富有诗意与未来感的大模型概念视觉片。</p>
+              <div class="media-meta-row">
+                <span>1920×1080 · 30fps</span>
+                <span>时长 38.8s · 声画动效</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Douyin Viral Case -->
+          <article class="viral-card">
+            <div class="viral-phone" id="viralZoomBtn" role="button" tabindex="0" title="点击放大查看抖音真实数据截图">
+              <img src="assets/img/douyin_viral.jpg" alt="抖音 AI 视频 23.3万播放 5187点赞截图">
+            </div>
+            <div class="viral-info">
+              <div class="media-tag" style="color:var(--vermilion);">SOCIAL VIRAL · 抖音实测破圈</div>
+              <h3>AI Muse 纪录片级视觉短片</h3>
+              <div class="viral-stats">
+                <div class="viral-stat"><b>23.3 万</b><span>真实自然播放</span></div>
+                <div class="viral-stat"><b>5,187</b><span>用户点赞</span></div>
+                <div class="viral-stat"><b>1,170</b><span>评论热议</span></div>
+                <div class="viral-stat"><b>876</b><span>收藏转发</span></div>
+              </div>
+              <p class="viral-quote">账号 <strong>@买菜不卖肉</strong> 发布：“AI Muse 做的视频，这简直和纪录片一模一样”——以极高逼真度引发真实观众自发讨论与传播，验证了对大众审美的精准把控。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 第四大类：交互式数字艺术 ＆ 宋韵海报画册 ================= -->
+    <section class="section" id="cat-other">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">CATEGORY 04 · INTERACTIVE DIGITAL ART ＆ EDITORIAL GRAPHICS</div>
+            <h2 class="section-title">第四大类 · 交互式数字艺术 ＆ 宋韵海报画册</h2>
+            <p class="section-desc">延伸软件交互与平面考据的跨界表达：包含单文件离线 HTML5 交互山水艺术程序，以及宜春城市文明宋韵木刻海报、十二时辰风物画册与非虚构史料手记。</p>
+          </div>
+          <span class="cat-count-badge">共 3 组跨界专题 · 交互原型 + 300DPI 平面画册</span>
+        </div>
+
+        <div class="portfolio-grid" id="gridOther"></div>
+      </div>
+    </section>
+
+    <!-- ================= Capabilities & Methodology ================= -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">ENGINEERING × CREATIVE STACK · 核心竞争力</div>
+            <h2 class="section-title">为什么我的 AIGC 作品具备“落地级确定性”？</h2>
+            <p class="section-desc">不满足于单一工具抽卡——我将软件工程的系统拆解、文献考据的严谨态度与东方视觉审美融为一条可复现的生产管线。</p>
+          </div>
+        </div>
+
+        <div class="cap-grid">
+          <div class="cap-card">
+            <div class="cap-num">01 / AI SYSTEMS</div>
+            <h3>本机 AI 应用与交互开发</h3>
+            <p>能够从 0 到 1 完成离线推理封装、核心算法编研、可视化工作台与自动化测试验证，将 AI 真正做成解决产业痛点的产品。</p>
+            <div class="cap-tools">
+              <span class="tag">Python</span><span class="tag">faster-whisper</span><span class="tag">Flask</span><span class="tag">HTML5 Canvas</span><span class="tag">Web Audio</span>
+            </div>
+          </div>
+
+          <div class="cap-card">
+            <div class="cap-num">02 / IP &amp; INDUSTRIAL</div>
+            <h3>城市 IP 与工业级文创</h3>
+            <p>打通“史料考据 → 比例三视图 → CMF 材质定义 → 5层开模/包装CAD刀版 → 产带 BOM 毛利测算 → 300DPI 展板画册”全链条。</p>
+            <div class="cap-tools">
+              <span class="tag">Muse AI</span><span class="tag">SVG 矢量制图</span><span class="tag">CAD 刀版</span><span class="tag">CMF 规范</span><span class="tag">商业闭环</span>
+            </div>
+          </div>
+
+          <div class="cap-card">
+            <div class="cap-num">03 / CINEMA PIPELINE</div>
+            <h3>电影级多模型视听制片</h3>
+            <p>以角色 Visual Bible 与分镜脚本统筹多模型协同，结合自研 Python 程序动画、科学特效、开源 TTS/配乐与广播级响度母带。</p>
+            <div class="cap-tools">
+              <span class="tag">即梦/Dreamina</span><span class="tag">可灵/Vidu</span><span class="tag">OpenAI Codex</span><span class="tag">Qwen3-TTS</span><span class="tag">FFmpeg</span>
+            </div>
+          </div>
+
+          <div class="cap-card">
+            <div class="cap-num">04 / COMPLIANCE</div>
+            <h3>考据严谨与全流程合规</h3>
+            <p>每项作品坚持权威方志/国标核查、零版权争议开源字体/原创音频，严格执行 GB 45438-2025 显隐式 AI 标识与跨学院团队协同。</p>
+            <div class="cap-tools">
+              <span class="tag">GB 45438-2025</span><span class="tag">SHA-256 存证</span><span class="tag">史料溯源</span><span class="tag">跨学院协作</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact Card ================= -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-avatar">
+            <img src="assets/img/profile_formal.jpg" alt="沈暄词正式形象照">
+          </div>
+          <div class="contact-info">
+            <h2>沈暄词</h2>
+            <div class="edu">南通大学人工智能与计算机学院 · 2024级软件工程专业</div>
+            <p>如需查阅完整项目说明书、未公开参赛视频母片或离线体验包，可通过以下方式直接联系交流。</p>
+            <div class="contact-items">
+              <button class="contact-pill" type="button" data-copy="19732363906" data-label="手机号">
+                <span>📞 手机</span><code>19732363906</code>
+              </button>
+              <button class="contact-pill" type="button" data-copy="xcs321221" data-label="微信号">
+                <span>💬 微信</span><code>xcs321221</code>
+              </button>
+              <span class="contact-pill"><span>🎵 抖音</span><code>@买菜不卖肉</code></span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <button class="btn btn-primary" data-print type="button">⬇ 一键导出精装 PDF</button>
+            <a class="btn btn-secondary" href="#about">↑ 返回顶部</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 沈暄词 · 南通大学人工智能与计算机学院（2024级软件工程）</span>
+      <span>本作品集内置响应式画廊与 A4 精装 PDF 打印样式 · 全部视觉资产均来自个人真实参赛与原创项目</span>
+    </div>
+  </footer>
+
+  <!-- ================= Project Detail Modal ================= -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="modal-head-meta" id="modalComp"></div>
+          <div class="modal-head-org" id="modalOrg"></div>
+          <h3 id="modalTitle"></h3>
+        </div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="关闭窗口">×</button>
+      </div>
+      <div class="modal-scroll">
+        <div class="modal-meta-grid" id="modalMeta"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-highlights" id="modalHighlights"></ul>
+        <div class="modal-gallery-title">
+          <span>成品截图 / 设计展板 / 说明书高清画廊</span>
+          <small id="modalGalleryCount" style="font-weight:400; color:var(--ink-muted);"></small>
+        </div>
+        <div class="modal-gallery" id="modalGallery"></div>
+        <div class="modal-compliance" id="modalCompliance"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Full-Screen HD Lightbox ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="高清大图预览">
+    <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="关闭放大">×</button>
+    <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="上一张">‹</button>
+    <img id="lbImg" src="" alt="">
+    <div class="lightbox-caption" id="lbCaption"></div>
+    <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="下一张">›</button>
+  </div>
+
+  <!-- ================= Toast Notification ================= -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
